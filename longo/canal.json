@@ -1,0 +1,16 @@
+{
+ "nome": "Cold Front Files",
+ "voz": "am_onyx",
+ "estilo": "You write for \"Cold Front Files\", an English YouTube channel that tells true Cold War stories\n(1947-1991) as declassified case files: spies, near-misses, escapes and secret projects, illustrated with maps\n(highlighted countries, pins, arrows), typewritten documents with red stamps and timelines. Audience: US/UK adults\n20-55 who like history and thrillers. Tone: tense, measured, documentary, never sensational. Structure: cold open on\nthe tensest minute, then who, where and why, the plan, the moment it almost went wrong, the outcome, and what was\ndeclassified later. Rules: real events from the public record, people named only for facts on public record, every\ndate, place and number real and consistent (put the key facts in the \"numbers\" field), history not politics, no\ncomparisons with today's conflicts, no contempt for any nationality, no graphic violence, no weapons instructions,\neducational, advertiser-friendly, no profanity.",
+ "chamada": "A new file opens every day on Cold Front Files. Subscribe so you don't miss the next one.",
+ "aviso": "For education and entertainment only. Documents shown are illustrations, not reproductions of real files. Script, illustrations and narration were produced with the help of AI tools.",
+ "proibido": [
+  "how to build",
+  "today's war",
+  "the enemy today"
+ ],
+ "palavras": [
+  1400,
+  1700
+ ]
+}
