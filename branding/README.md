@@ -1,6 +1,6 @@
 # Branding — Cold Front Files
-- Nome: **Cold Front Files**. Handle sugerido no YouTube: @ColdFrontFiles (reservas: @ColdFrontFilesHQ, @TheColdFrontFiles). TikTok: @coldfrontfiles.
-  Disponibilidade dos @ não pôde ser conferida da nuvem; busca na web em 2026-12-01 não achou canal com esse nome.
+- Nome: **Cold Front Files**. Canal no YouTube (criado em 2026-12-04): @ColdFrontFilesHQ, ID UCs-Hp7LAVCP6FsYV5vZ1o8Q. TikTok: @coldfrontfiles.
+  Repositório: github.com/victorarcoslab/coldfront-studio (público).
 - Conceito: histórias reais da Guerra Fria (1947-1991) contadas como dossiês desclassificados, com mapas, carimbos e linhas do tempo (história moderna de nicho, RPM alto).
 - perfil-oficial.png: 1000x1000, seguro para recorte circular. banner-youtube.png: 2560x1440, texto na área segura.
 - Paleta: fundo #28302C, contorno #14181A, destaque #CE262A, corpo #EAE0C4, enfeite #C4BA96. Fontes e estilo: criador-de-videos/quadro/estilos.py.
