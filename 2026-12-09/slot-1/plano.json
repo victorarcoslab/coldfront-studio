@@ -1,0 +1,316 @@
+{
+ "day": "2026-12-09",
+ "slot": 1,
+ "fps": 24,
+ "total": 66.253,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.295,
+   "spec": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "BUNKER ALARM",
+    "name": "SERPUKHOV-15",
+    "display": "0:00",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "TIME",
+      "sub": "MIDNIGHT"
+     },
+     {
+      "label": "DATE",
+      "sub": "26 SEP 1983"
+     }
+    ],
+    "frames": 103,
+    "seed": 0
+   }
+  },
+  {
+   "i": 1,
+   "start": 4.295,
+   "end": 9.381,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "DETECTION BUNKER",
+    "draw": {
+     "kind": "map",
+     "focus": "eastern europe",
+     "highlight": [
+      "Soviet Union"
+     ],
+     "pins": [
+      "Moscow"
+     ],
+     "arrows": []
+    },
+    "frames": 122,
+    "seed": 0,
+    "tex": "tex/01.png"
+   }
+  },
+  {
+   "i": 2,
+   "start": 9.381,
+   "end": 13.297,
+   "spec": {
+    "type": "bars",
+    "title": "MISSILE COUNT\nDETECTED",
+    "subtitle": "Incoming ICBM Tracks",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "TRACK 1",
+      "value": 1.0
+     },
+     {
+      "label": "TRACK 2",
+      "value": 5.0
+     }
+    ],
+    "hero": 1,
+    "frames": 94,
+    "seed": 0
+   }
+  },
+  {
+   "i": 3,
+   "start": 13.297,
+   "end": 18.774,
+   "spec": {
+    "type": "folha",
+    "kind": "document",
+    "title": "LAUNCH PROTOCOL",
+    "draw": {
+     "kind": "document",
+     "agency": "SOVIET ARMED FORCES",
+     "date": "26 SEP 1983",
+     "title": "IMMEDIATE LAUNCH AUTHORIZATION PROTOCOL",
+     "stamp": "TOP SECRET",
+     "lines": 8
+    },
+    "frames": 131,
+    "seed": 0,
+    "tex": "tex/03.png"
+   }
+  },
+  {
+   "i": 4,
+   "start": 18.774,
+   "end": 23.14,
+   "spec": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "TIME TO DECIDE",
+    "name": "PETROV",
+    "display": "5 MIN",
+    "fill": 0.8,
+    "callouts": [
+     {
+      "label": "OFFICER",
+      "sub": "STANISLAV PETROV"
+     },
+     {
+      "label": "WINDOW",
+      "sub": "5 MINUTES"
+     }
+    ],
+    "frames": 105,
+    "seed": 4
+   }
+  },
+  {
+   "i": 5,
+   "start": 23.14,
+   "end": 27.365,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "FIVE MISSILES",
+     "IS NOT AN",
+     "ALL OUT WAR"
+    ],
+    "highlight": "FIVE",
+    "frames": 101,
+    "seed": 0
+   }
+  },
+  {
+   "i": 6,
+   "start": 27.365,
+   "end": 31.485,
+   "spec": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "DUTY LOG",
+    "name": "PETROV",
+    "display": "FALSE ALARM REPORTED TO COMMAND",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "STATUS",
+      "sub": "SYSTEM GLITCH"
+     },
+     {
+      "label": "TIME",
+      "sub": "0:05 AM"
+     }
+    ],
+    "frames": 99,
+    "seed": 6
+   }
+  },
+  {
+   "i": 7,
+   "start": 31.485,
+   "end": 36.03,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "IMPACT TRACKING",
+    "draw": {
+     "kind": "map",
+     "focus": "eastern europe",
+     "highlight": [
+      "Soviet Union"
+     ],
+     "pins": [
+      "Moscow"
+     ],
+     "arrows": []
+    },
+    "frames": 109,
+    "seed": 0,
+    "tex": "tex/07.png"
+   }
+  },
+  {
+   "i": 8,
+   "start": 36.03,
+   "end": 39.63,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "NO MISSILES",
+      "STRIKE SOVIET",
+      "TERRITORY"
+     ],
+     "circle": "NO MISSILES",
+     "sub": "Early warning alarm proven false as no impacts occur"
+    },
+    "frames": 86,
+    "seed": 0
+   }
+  },
+  {
+   "i": 9,
+   "start": 39.63,
+   "end": 44.53,
+   "spec": {
+    "type": "objeto",
+    "object": "candle",
+    "title": "FALSE TRIGGER",
+    "name": "SATELLITE",
+    "display": "CLOUDS",
+    "fill": 0.3,
+    "callouts": [
+     {
+      "label": "CAUSE",
+      "sub": "SUNLIGHT ON CLOUDS"
+     },
+     {
+      "label": "SYSTEM",
+      "sub": "OKO SATELLITE"
+     }
+    ],
+    "frames": 118,
+    "seed": 9
+   }
+  },
+  {
+   "i": 10,
+   "start": 44.53,
+   "end": 49.161,
+   "spec": {
+    "type": "folha",
+    "kind": "document",
+    "title": "OFFICIAL REPRIMAND",
+    "draw": {
+     "kind": "document",
+     "agency": "MINISTRY OF DEFENSE",
+     "date": "26 SEP 1983",
+     "title": "FAILURE TO COMPLETE LOG PROTOCOL",
+     "stamp": "CLASSIFIED",
+     "lines": 8
+    },
+    "frames": 111,
+    "seed": 0,
+    "tex": "tex/10.png"
+   }
+  },
+  {
+   "i": 11,
+   "start": 49.161,
+   "end": 55.627,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "1983 NUCLEAR",
+      "NEAR MISS",
+      "UNCOVERED"
+     ],
+     "circle": "NEAR MISS",
+     "sub": "Declassified records show world came seconds from war"
+    },
+    "frames": 155,
+    "seed": 0
+   }
+  },
+  {
+   "i": 12,
+   "start": 55.627,
+   "end": 60.42,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "GLOBAL DEFENSE",
+    "draw": {
+     "kind": "map",
+     "focus": "world",
+     "highlight": [
+      "Soviet Union"
+     ],
+     "pins": [
+      "Moscow"
+     ],
+     "arrows": []
+    },
+    "frames": 115,
+    "seed": 0,
+    "tex": "tex/12.png"
+   }
+  },
+  {
+   "i": 13,
+   "start": 60.42,
+   "end": 66.253,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "THE BRAVEST",
+     "CHOICE WAS TO",
+     "DO NOTHING"
+    ],
+    "highlight": "NOTHING",
+    "frames": 140,
+    "seed": 0
+   }
+  }
+ ]
+}

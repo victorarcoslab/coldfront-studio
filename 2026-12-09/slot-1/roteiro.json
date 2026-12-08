@@ -1,0 +1,271 @@
+{
+ "topic": "1983 Soviet nuclear false alarm incident and Stanislav Petrov",
+ "title": "The Man Who Saved the World by Doing Nothing",
+ "character": "Stanislav Petrov, duty officer",
+ "retention_devices": "The peak is the 20-minute wait for impact in Beat 8 followed by relief in Beat 9. Re-hooks open at Beat 3 (multiple missile alerts), Beat 7 (disobeying military launch protocol), and Beat 11 (official reprimand).",
+ "beats": [
+  {
+   "say": "At midnight on September 26, 1983, sirens screamed.",
+   "emotion": "panic",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "BUNKER ALARM",
+    "name": "SERPUKHOV-15",
+    "display": "0:00",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "TIME",
+      "sub": "MIDNIGHT"
+     },
+     {
+      "label": "DATE",
+      "sub": "26 SEP 1983"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Inside a secret Soviet bunker near Moscow, computers reported incoming missiles.",
+   "emotion": "tension",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "DETECTION BUNKER",
+    "draw": {
+     "kind": "map",
+     "focus": "eastern europe",
+     "highlight": [
+      "Soviet Union"
+     ],
+     "pins": [
+      "Moscow"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "First one nuclear missile appeared, then four more joined on screen.",
+   "emotion": "fear",
+   "shot": {
+    "type": "bars",
+    "title": "MISSILE COUNT\nDETECTED",
+    "subtitle": "Incoming ICBM Tracks",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "TRACK 1",
+      "value": 1.0
+     },
+     {
+      "label": "TRACK 2",
+      "value": 5.0
+     }
+    ],
+    "hero": 1
+   }
+  },
+  {
+   "say": "Standard military protocol required an immediate report to initiate instant counterstrike.",
+   "emotion": "pressure",
+   "shot": {
+    "type": "folha",
+    "kind": "document",
+    "title": "LAUNCH PROTOCOL",
+    "draw": {
+     "kind": "document",
+     "agency": "SOVIET ARMED FORCES",
+     "date": "26 SEP 1983",
+     "title": "IMMEDIATE LAUNCH AUTHORIZATION PROTOCOL",
+     "stamp": "TOP SECRET",
+     "lines": 8
+    }
+   }
+  },
+  {
+   "say": "Duty officer Stanislav Petrov had only five short minutes to decide.",
+   "emotion": "uncertainty",
+   "shot": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "TIME TO DECIDE",
+    "name": "PETROV",
+    "display": "5 MIN",
+    "fill": 0.8,
+    "callouts": [
+     {
+      "label": "OFFICER",
+      "sub": "STANISLAV PETROV"
+     },
+     {
+      "label": "WINDOW",
+      "sub": "5 MINUTES"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He reasoned that a real attack by America would involve hundreds of missiles.",
+   "emotion": "focus",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "FIVE MISSILES",
+     "IS NOT AN",
+     "ALL OUT WAR"
+    ],
+    "highlight": "FIVE"
+   }
+  },
+  {
+   "say": "Petrov called his superiors and reported a false alarm computer glitch.",
+   "emotion": "resolve",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "DUTY LOG",
+    "name": "PETROV",
+    "display": "FALSE ALARM REPORTED TO COMMAND",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "STATUS",
+      "sub": "SYSTEM GLITCH"
+     },
+     {
+      "label": "TIME",
+      "sub": "0:05 AM"
+     }
+    ]
+   }
+  },
+  {
+   "say": "For twenty excruciating minutes, the crew waited for potential impact in silence.",
+   "emotion": "suspense",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "IMPACT TRACKING",
+    "draw": {
+     "kind": "map",
+     "focus": "eastern europe",
+     "highlight": [
+      "Soviet Union"
+     ],
+     "pins": [
+      "Moscow"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "No warheads hit the earth, proving his courageous instinct right.",
+   "emotion": "relief",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "NO MISSILES",
+      "STRIKE SOVIET",
+      "TERRITORY"
+     ],
+     "circle": "NO MISSILES",
+     "sub": "Early warning alarm proven false as no impacts occur"
+    }
+   }
+  },
+  {
+   "say": "Satellites had mistaken sunlight reflected off high clouds for rocket launch plumes.",
+   "emotion": "realization",
+   "shot": {
+    "type": "objeto",
+    "object": "candle",
+    "title": "FALSE TRIGGER",
+    "name": "SATELLITE",
+    "display": "CLOUDS",
+    "fill": 0.3,
+    "callouts": [
+     {
+      "label": "CAUSE",
+      "sub": "SUNLIGHT ON CLOUDS"
+     },
+     {
+      "label": "SYSTEM",
+      "sub": "OKO SATELLITE"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Instead of receiving a medal, Petrov was formally reprimanded for paperwork mistakes.",
+   "emotion": "frustration",
+   "shot": {
+    "type": "folha",
+    "kind": "document",
+    "title": "OFFICIAL REPRIMAND",
+    "draw": {
+     "kind": "document",
+     "agency": "MINISTRY OF DEFENSE",
+     "date": "26 SEP 1983",
+     "title": "FAILURE TO COMPLETE LOG PROTOCOL",
+     "stamp": "CLASSIFIED",
+     "lines": 8
+    }
+   }
+  },
+  {
+   "say": "The dangerous incident remained secret until declassified military documents surfaced in 1998.",
+   "emotion": "shock",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "1983 NUCLEAR",
+      "NEAR MISS",
+      "UNCOVERED"
+     ],
+     "circle": "NEAR MISS",
+     "sub": "Declassified records show world came seconds from war"
+    }
+   }
+  },
+  {
+   "say": "One calm officer stood between a computer false alarm and global extinction.",
+   "emotion": "awe",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "GLOBAL DEFENSE",
+    "draw": {
+     "kind": "map",
+     "focus": "world",
+     "highlight": [
+      "Soviet Union"
+     ],
+     "pins": [
+      "Moscow"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "Sometimes the greatest bravery is choosing to pause when protocol demands action.",
+   "emotion": "reflection",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "THE BRAVEST",
+     "CHOICE WAS TO",
+     "DO NOTHING"
+    ],
+    "highlight": "NOTHING"
+   }
+  }
+ ],
+ "words": 158,
+ "angulo": "a near miss: a false alarm or a misread signal, and the person who waited"
+}
