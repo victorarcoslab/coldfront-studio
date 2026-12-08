@@ -1,0 +1,300 @@
+{
+ "day": "2026-12-09",
+ "slot": 2,
+ "fps": 24,
+ "total": 63.066,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.895,
+   "spec": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "CHECKPOINT TIME",
+    "name": "MIDDAY",
+    "display": "12:00",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Checkpoint Charlie",
+      "sub": "The crossing point"
+     },
+     {
+      "label": "Time of Dash",
+      "sub": "Broad daylight"
+     }
+    ],
+    "frames": 141,
+    "seed": 43
+   }
+  },
+  {
+   "i": 1,
+   "start": 5.895,
+   "end": 10.395,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "THE DIVIDED CITY",
+    "draw": {
+     "kind": "map",
+     "focus": "berlin",
+     "highlight": [
+      "Germany"
+     ],
+     "pins": [
+      "Berlin"
+     ],
+     "arrows": []
+    },
+    "frames": 108,
+    "seed": 43,
+    "tex": "tex/01.png"
+   }
+  },
+  {
+   "i": 2,
+   "start": 10.395,
+   "end": 15.756,
+   "spec": {
+    "type": "folha",
+    "kind": "document",
+    "title": "CROSSING PLAN",
+    "draw": {
+     "kind": "document",
+     "agency": "AUSTRIAN CITIZEN",
+     "date": "05 MAY 1963",
+     "title": "BARRIER HEIGHT REPORT",
+     "stamp": "CLASSIFIED",
+     "lines": 8
+    },
+    "frames": 129,
+    "seed": 43,
+    "tex": "tex/02.png"
+   }
+  },
+  {
+   "i": 3,
+   "start": 15.756,
+   "end": 20.345,
+   "spec": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "MODIFICATIONS",
+    "name": "PLAN",
+    "display": "95 cm",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Steel Barrier",
+      "sub": "95 cm from ground"
+     },
+     {
+      "label": "Windshield",
+      "sub": "Removed to lower profile"
+     }
+    ],
+    "frames": 110,
+    "seed": 46
+   }
+  },
+  {
+   "i": 4,
+   "start": 20.345,
+   "end": 24.924,
+   "spec": {
+    "type": "bars",
+    "title": "MEASURING\nFREEDOM",
+    "subtitle": "Height in centimeters",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Barrier",
+      "value": 95.0
+     },
+     {
+      "label": "Sprite",
+      "value": 90.0
+     }
+    ],
+    "hero": 1,
+    "frames": 110,
+    "seed": 43
+   }
+  },
+  {
+   "i": 5,
+   "start": 24.924,
+   "end": 28.742,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "THE ESCAPE ROUTE",
+    "draw": {
+     "kind": "map",
+     "focus": "berlin",
+     "highlight": [
+      "Germany"
+     ],
+     "pins": [],
+     "arrows": [
+      [
+       "East Berlin",
+       "West Berlin"
+      ]
+     ]
+    },
+    "frames": 92,
+    "seed": 43,
+    "tex": "tex/05.png"
+   }
+  },
+  {
+   "i": 6,
+   "start": 28.742,
+   "end": 33.263,
+   "spec": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "THE SECONDS",
+    "name": "ACTION",
+    "display": "0:02",
+    "fill": 0.2,
+    "callouts": [
+     {
+      "label": "Decision Time",
+      "sub": "Seconds to impact"
+     },
+     {
+      "label": "Acceleration",
+      "sub": "Full throttle"
+     }
+    ],
+    "frames": 109,
+    "seed": 49
+   }
+  },
+  {
+   "i": 7,
+   "start": 33.263,
+   "end": 38.613,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "ESCAPE UNDER",
+      "THE BARRIER",
+      "BERLIN SHOCKED"
+     ],
+     "circle": "ESCAPE",
+     "sub": "A sports car defies the Wall in broad daylight."
+    },
+    "frames": 128,
+    "seed": 43
+   }
+  },
+  {
+   "i": 8,
+   "start": 38.613,
+   "end": 42.886,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "A CRASH",
+     "NEVER",
+     "HAPPENED"
+    ],
+    "highlight": "NEVER",
+    "frames": 103,
+    "seed": 43
+   }
+  },
+  {
+   "i": 9,
+   "start": 42.886,
+   "end": 47.43,
+   "spec": {
+    "type": "folha",
+    "kind": "document",
+    "title": "AFTER ACTION",
+    "draw": {
+     "kind": "document",
+     "agency": "US ARMY BERLIN",
+     "date": "05 MAY 1963",
+     "title": "SUCCESSFUL CROSSING",
+     "stamp": "CLASSIFIED",
+     "lines": 8
+    },
+    "frames": 109,
+    "seed": 43,
+    "tex": "tex/09.png"
+   }
+  },
+  {
+   "i": 10,
+   "start": 47.43,
+   "end": 52.946,
+   "spec": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "THE ESCAPEES",
+    "name": "HEINZ",
+    "display": "3 SAFE",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "The Count",
+      "sub": "3 people safe"
+     },
+     {
+      "label": "The Gap",
+      "sub": "5 centimeters"
+     }
+    ],
+    "frames": 132,
+    "seed": 53
+   }
+  },
+  {
+   "i": 11,
+   "start": 52.946,
+   "end": 58.039,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "THE WALL CLOSES",
+    "draw": {
+     "kind": "map",
+     "focus": "berlin",
+     "highlight": [
+      "Germany"
+     ],
+     "pins": [
+      "Berlin"
+     ],
+     "arrows": []
+    },
+    "frames": 122,
+    "seed": 43,
+    "tex": "tex/11.png"
+   }
+  },
+  {
+   "i": 12,
+   "start": 58.039,
+   "end": 63.066,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "WHEN A WALL",
+     "IS HIGH",
+     "GO LOW"
+    ],
+    "highlight": "LOW",
+    "frames": 121,
+    "seed": 43
+   }
+  }
+ ]
+}

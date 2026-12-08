@@ -1,0 +1,258 @@
+{
+ "topic": "The Heinz Meixner 1963 Austin-Healey Sprite escape",
+ "title": "Escape Under the Wall: The 95-Centimeter Gap",
+ "character": "Heinz Meixner, Austrian motorist",
+ "retention_devices": "The peak occurs at beat 8 during the moment the car slides under the barrier. Re-hooks are placed at beat 3 (the measurement) and beat 7 (the high-stakes decision to floor the engine).",
+ "beats": [
+  {
+   "say": "Midday, 5 MAY 1963. A red sports car speeds toward the Berlin Wall.",
+   "emotion": "tense",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "CHECKPOINT TIME",
+    "name": "MIDDAY",
+    "display": "12:00",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Checkpoint Charlie",
+      "sub": "The crossing point"
+     },
+     {
+      "label": "Time of Dash",
+      "sub": "Broad daylight"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Heinz Meixner needs to smuggle his fiancée out of East Berlin.",
+   "emotion": "determined",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "THE DIVIDED CITY",
+    "draw": {
+     "kind": "map",
+     "focus": "berlin",
+     "highlight": [
+      "Germany"
+     ],
+     "pins": [
+      "Berlin"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "He measures the barrier at Checkpoint Charlie. It is 95 centimeters high.",
+   "emotion": "calculating",
+   "shot": {
+    "type": "folha",
+    "kind": "document",
+    "title": "CROSSING PLAN",
+    "draw": {
+     "kind": "document",
+     "agency": "AUSTRIAN CITIZEN",
+     "date": "05 MAY 1963",
+     "title": "BARRIER HEIGHT REPORT",
+     "stamp": "CLASSIFIED",
+     "lines": 8
+    }
+   }
+  },
+  {
+   "say": "Meixner buys an Austin-Healey Sprite and removes the windshield to lower it.",
+   "emotion": "focused",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "MODIFICATIONS",
+    "name": "PLAN",
+    "display": "95 cm",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Steel Barrier",
+      "sub": "95 cm from ground"
+     },
+     {
+      "label": "Windshield",
+      "sub": "Removed to lower profile"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He deflates the tires until the car is just 90 centimeters tall.",
+   "emotion": "tense",
+   "shot": {
+    "type": "bars",
+    "title": "MEASURING\nFREEDOM",
+    "subtitle": "Height in centimeters",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Barrier",
+      "value": 95.0
+     },
+     {
+      "label": "Sprite",
+      "value": 90.0
+     }
+    ],
+    "hero": 1
+   }
+  },
+  {
+   "say": "His fiancée and her mother hide in the back, protected by bricks.",
+   "emotion": "anxious",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "THE ESCAPE ROUTE",
+    "draw": {
+     "kind": "map",
+     "focus": "berlin",
+     "highlight": [
+      "Germany"
+     ],
+     "pins": [],
+     "arrows": [
+      [
+       "East Berlin",
+       "West Berlin"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "say": "He hands over his passport, then suddenly floors the engine toward the gate.",
+   "emotion": "urgent",
+   "shot": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "THE SECONDS",
+    "name": "ACTION",
+    "display": "0:02",
+    "fill": 0.2,
+    "callouts": [
+     {
+      "label": "Decision Time",
+      "sub": "Seconds to impact"
+     },
+     {
+      "label": "Acceleration",
+      "sub": "Full throttle"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The car ducks under the 95 centimeter beam with 5 centimeters of clearance.",
+   "emotion": "thrilled",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "ESCAPE UNDER",
+      "THE BARRIER",
+      "BERLIN SHOCKED"
+     ],
+     "circle": "ESCAPE",
+     "sub": "A sports car defies the Wall in broad daylight."
+    }
+   }
+  },
+  {
+   "say": "Guards are shocked. They expect a crash, but the car vanishes underneath.",
+   "emotion": "surprised",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "A CRASH",
+     "NEVER",
+     "HAPPENED"
+    ],
+    "highlight": "NEVER"
+   }
+  },
+  {
+   "say": "He skids into West Berlin, stopping in front of stunned American soldiers.",
+   "emotion": "relieved",
+   "shot": {
+    "type": "folha",
+    "kind": "document",
+    "title": "AFTER ACTION",
+    "draw": {
+     "kind": "document",
+     "agency": "US ARMY BERLIN",
+     "date": "05 MAY 1963",
+     "title": "SUCCESSFUL CROSSING",
+     "stamp": "CLASSIFIED",
+     "lines": 8
+    }
+   }
+  },
+  {
+   "say": "All 3 passengers are safe. 5 centimeters was the difference between life and death.",
+   "emotion": "satisfied",
+   "shot": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "THE ESCAPEES",
+    "name": "HEINZ",
+    "display": "3 SAFE",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "The Count",
+      "sub": "3 people safe"
+     },
+     {
+      "label": "The Gap",
+      "sub": "5 centimeters"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Within hours, East German engineers begin welding vertical bars to every gate.",
+   "emotion": "serious",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "THE WALL CLOSES",
+    "draw": {
+     "kind": "map",
+     "focus": "berlin",
+     "highlight": [
+      "Germany"
+     ],
+     "pins": [
+      "Berlin"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "Meixner proved that when a wall is high, the only way out is low.",
+   "emotion": "triumphant",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "WHEN A WALL",
+     "IS HIGH",
+     "GO LOW"
+    ],
+    "highlight": "LOW"
+   }
+  }
+ ],
+ "words": 162,
+ "angulo": "an escape across a border or a wall, and the detail that made it work"
+}

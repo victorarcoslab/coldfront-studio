@@ -1,66 +1,86 @@
 {
- "topic": "1983 Soviet nuclear false alarm incident and Stanislav Petrov",
+ "topic": "The 1983 Soviet nuclear false alarm incident",
  "title": "The Man Who Saved the World by Doing Nothing",
- "character": "Stanislav Petrov, duty officer",
- "retention_devices": "The peak is the 20-minute wait for impact in Beat 8 followed by relief in Beat 9. Re-hooks open at Beat 3 (multiple missile alerts), Beat 7 (disobeying military launch protocol), and Beat 11 (official reprimand).",
+ "character": "Stanislav Petrov, Lieutenant Colonel",
+ "retention_devices": "The peak of tension occurs at 00:40 AM, the calculated moment of nuclear impact.",
  "beats": [
   {
-   "say": "At midnight on September 26, 1983, sirens screamed.",
-   "emotion": "panic",
+   "say": "00:14 AM. 26 SEP 1983. A Soviet bunker detects a nuclear launch.",
+   "emotion": "tense",
    "shot": {
-    "type": "objeto",
-    "object": "alarm_clock",
-    "title": "BUNKER ALARM",
-    "name": "SERPUKHOV-15",
-    "display": "0:00",
-    "fill": 1.0,
-    "callouts": [
-     {
-      "label": "TIME",
-      "sub": "MIDNIGHT"
-     },
-     {
-      "label": "DATE",
-      "sub": "26 SEP 1983"
-     }
-    ]
+    "type": "folha",
+    "kind": "document",
+    "title": "RADAR LOG",
+    "draw": {
+     "kind": "document",
+     "agency": "Serpukhov-15",
+     "date": "26 SEP 1983",
+     "title": "INCIDENT REPORT 0014",
+     "stamp": "CLASSIFIED",
+     "lines": 8
+    }
    }
   },
   {
-   "say": "Inside a secret Soviet bunker near Moscow, computers reported incoming missiles.",
-   "emotion": "tension",
+   "say": "Lieutenant Colonel Stanislav Petrov is the duty officer at Serpukhov-15 near Moscow.",
+   "emotion": "measured",
    "shot": {
     "type": "folha",
     "kind": "map",
-    "title": "DETECTION BUNKER",
+    "title": "SOVIET COMMAND",
     "draw": {
      "kind": "map",
-     "focus": "eastern europe",
+     "focus": [
+      "Russia"
+     ],
      "highlight": [
-      "Soviet Union"
+      "russia"
      ],
      "pins": [
-      "Moscow"
+      "Moscow",
+      "Serpukhov-15"
      ],
      "arrows": []
     }
    }
   },
   {
-   "say": "First one nuclear missile appeared, then four more joined on screen.",
-   "emotion": "fear",
+   "say": "A single American Minuteman missile suddenly appears on his early-warning satellite monitor.",
+   "emotion": "surprised",
+   "shot": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "SATELLITE DATA",
+    "name": "MINUTEMAN",
+    "display": "$0",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Oko Signal",
+      "sub": "Infrared detection"
+     },
+     {
+      "label": "Target",
+      "sub": "Soviet Territory"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then 1 missile becomes 5. Petrov has only 20 minutes to decide.",
+   "emotion": "urgent",
    "shot": {
     "type": "bars",
-    "title": "MISSILE COUNT\nDETECTED",
-    "subtitle": "Incoming ICBM Tracks",
+    "title": "TRACKED\nOBJECTS",
+    "subtitle": "MISSILE COUNT",
     "fmt": "{:,}",
     "items": [
      {
-      "label": "TRACK 1",
+      "label": "Initial",
       "value": 1.0
      },
      {
-      "label": "TRACK 2",
+      "label": "Total",
       "value": 5.0
      }
     ],
@@ -68,201 +88,160 @@
    }
   },
   {
-   "say": "Standard military protocol required an immediate report to initiate instant counterstrike.",
-   "emotion": "pressure",
+   "say": "He knows a real American strike would involve hundreds of incoming missiles.",
+   "emotion": "analytical",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "WHY ONLY",
+     "FIVE",
+     "MISSILES?"
+    ],
+    "highlight": "FIVE"
+   }
+  },
+  {
+   "say": "Computer systems report 'Highest Reliability,' but Petrov suspects a technical malfunction.",
+   "emotion": "skeptical",
    "shot": {
     "type": "folha",
     "kind": "document",
-    "title": "LAUNCH PROTOCOL",
+    "title": "SYSTEM STATUS",
     "draw": {
      "kind": "document",
-     "agency": "SOVIET ARMED FORCES",
+     "agency": "OKO SATELLITE NETWORK",
      "date": "26 SEP 1983",
-     "title": "IMMEDIATE LAUNCH AUTHORIZATION PROTOCOL",
+     "title": "RELIABILITY LEVEL 1",
      "stamp": "TOP SECRET",
      "lines": 8
     }
    }
   },
   {
-   "say": "Duty officer Stanislav Petrov had only five short minutes to decide.",
-   "emotion": "uncertainty",
-   "shot": {
-    "type": "objeto",
-    "object": "hourglass",
-    "title": "TIME TO DECIDE",
-    "name": "PETROV",
-    "display": "5 MIN",
-    "fill": 0.8,
-    "callouts": [
-     {
-      "label": "OFFICER",
-      "sub": "STANISLAV PETROV"
-     },
-     {
-      "label": "WINDOW",
-      "sub": "5 MINUTES"
-     }
-    ]
-   }
-  },
-  {
-   "say": "He reasoned that a real attack by America would involve hundreds of missiles.",
-   "emotion": "focus",
-   "shot": {
-    "type": "quote",
-    "lines": [
-     "FIVE MISSILES",
-     "IS NOT AN",
-     "ALL OUT WAR"
-    ],
-    "highlight": "FIVE"
-   }
-  },
-  {
-   "say": "Petrov called his superiors and reported a false alarm computer glitch.",
-   "emotion": "resolve",
+   "say": "He picks up the phone to report the signals as a false alarm.",
+   "emotion": "decisive",
    "shot": {
     "type": "objeto",
     "object": "notebook",
     "title": "DUTY LOG",
     "name": "PETROV",
-    "display": "FALSE ALARM REPORTED TO COMMAND",
-    "fill": 1.0,
+    "display": "REPORT: FALSE ALARM",
+    "fill": 0.5,
     "callouts": [
      {
-      "label": "STATUS",
-      "sub": "SYSTEM GLITCH"
+      "label": "Action",
+      "sub": "Manual override"
      },
      {
-      "label": "TIME",
-      "sub": "0:05 AM"
+      "label": "Reason",
+      "sub": "Logic check"
      }
     ]
    }
   },
   {
-   "say": "For twenty excruciating minutes, the crew waited for potential impact in silence.",
-   "emotion": "suspense",
-   "shot": {
-    "type": "folha",
-    "kind": "map",
-    "title": "IMPACT TRACKING",
-    "draw": {
-     "kind": "map",
-     "focus": "eastern europe",
-     "highlight": [
-      "Soviet Union"
-     ],
-     "pins": [
-      "Moscow"
-     ],
-     "arrows": []
-    }
-   }
-  },
-  {
-   "say": "No warheads hit the earth, proving his courageous instinct right.",
-   "emotion": "relief",
+   "say": "If his logic is wrong, the Soviet Union will have no warning.",
+   "emotion": "fearful",
    "shot": {
     "type": "news",
     "paper": {
      "headline": [
-      "NO MISSILES",
-      "STRIKE SOVIET",
-      "TERRITORY"
+      "NUCLEAR",
+      "STRIKE",
+      "WARNING"
      ],
-     "circle": "NO MISSILES",
-     "sub": "Early warning alarm proven false as no impacts occur"
+     "circle": "WARNING",
+     "sub": "Moscow early-warning systems triggered by satellite data."
     }
    }
   },
   {
-   "say": "Satellites had mistaken sunlight reflected off high clouds for rocket launch plumes.",
-   "emotion": "realization",
+   "say": "00:40 AM. This is the exact minute the missiles are scheduled to hit.",
+   "emotion": "tense",
    "shot": {
     "type": "objeto",
-    "object": "candle",
-    "title": "FALSE TRIGGER",
-    "name": "SATELLITE",
-    "display": "CLOUDS",
-    "fill": 0.3,
+    "object": "alarm_clock",
+    "title": "IMPACT WINDOW",
+    "name": "STATION",
+    "display": "00:40",
+    "fill": 1.0,
     "callouts": [
      {
-      "label": "CAUSE",
-      "sub": "SUNLIGHT ON CLOUDS"
+      "label": "Deadline",
+      "sub": "Expected impact"
      },
      {
-      "label": "SYSTEM",
-      "sub": "OKO SATELLITE"
+      "label": "Location",
+      "sub": "Russian soil"
      }
     ]
    }
   },
   {
-   "say": "Instead of receiving a medal, Petrov was formally reprimanded for paperwork mistakes.",
-   "emotion": "frustration",
+   "say": "The deadline passes in total silence. No explosions shake the deep bunker walls.",
+   "emotion": "relieved",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "TOTAL",
+     "SILENCE",
+     "REMAINS"
+    ],
+    "highlight": "SILENCE"
+   }
+  },
+  {
+   "say": "In 1998, files revealed the Oko satellites mistook sunlight for nuclear launches.",
+   "emotion": "educational",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "GLOBAL IMPACT",
+    "draw": {
+     "kind": "map",
+     "focus": "world",
+     "highlight": [
+      "russia",
+      "usa"
+     ],
+     "pins": [],
+     "arrows": [
+      [
+       "USA",
+       "Russia"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "say": "Petrov was never hailed as a hero; he was reprimanded for paperwork.",
+   "emotion": "ironic",
    "shot": {
     "type": "folha",
     "kind": "document",
-    "title": "OFFICIAL REPRIMAND",
+    "title": "PERSONNEL FILE",
     "draw": {
      "kind": "document",
      "agency": "MINISTRY OF DEFENSE",
-     "date": "26 SEP 1983",
-     "title": "FAILURE TO COMPLETE LOG PROTOCOL",
-     "stamp": "CLASSIFIED",
+     "date": "20 OCT 1983",
+     "title": "OFFICIAL REPRIMAND",
+     "stamp": "CONFIDENTIAL",
      "lines": 8
     }
    }
   },
   {
-   "say": "The dangerous incident remained secret until declassified military documents surfaced in 1998.",
-   "emotion": "shock",
-   "shot": {
-    "type": "news",
-    "paper": {
-     "headline": [
-      "1983 NUCLEAR",
-      "NEAR MISS",
-      "UNCOVERED"
-     ],
-     "circle": "NEAR MISS",
-     "sub": "Declassified records show world came seconds from war"
-    }
-   }
-  },
-  {
-   "say": "One calm officer stood between a computer false alarm and global extinction.",
-   "emotion": "awe",
-   "shot": {
-    "type": "folha",
-    "kind": "map",
-    "title": "GLOBAL DEFENSE",
-    "draw": {
-     "kind": "map",
-     "focus": "world",
-     "highlight": [
-      "Soviet Union"
-     ],
-     "pins": [
-      "Moscow"
-     ],
-     "arrows": []
-    }
-   }
-  },
-  {
-   "say": "Sometimes the greatest bravery is choosing to pause when protocol demands action.",
-   "emotion": "reflection",
+   "say": "He saved the world by trusting his own judgment over the machines.",
+   "emotion": "satisfying",
    "shot": {
     "type": "quote",
     "lines": [
-     "THE BRAVEST",
-     "CHOICE WAS TO",
-     "DO NOTHING"
+     "TRUSTED HIS",
+     "OWN LOGIC",
+     "OVER MACHINES"
     ],
-    "highlight": "NOTHING"
+    "highlight": "LOGIC"
    }
   }
  ],

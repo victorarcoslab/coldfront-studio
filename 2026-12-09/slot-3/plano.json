@@ -1,0 +1,328 @@
+{
+ "day": "2026-12-09",
+ "slot": 3,
+ "fps": 24,
+ "total": 62.471,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.22,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Glienicke Bridge",
+    "draw": {
+     "kind": "map",
+     "focus": "berlin",
+     "highlight": [
+      "Germany"
+     ],
+     "pins": [
+      "Berlin"
+     ],
+     "arrows": [
+      [
+       "West",
+       "East"
+      ]
+     ]
+    },
+    "frames": 125,
+    "seed": 167,
+    "tex": "tex/00.png"
+   }
+  },
+  {
+   "i": 1,
+   "start": 5.22,
+   "end": 9.481,
+   "spec": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "The Spy",
+    "name": "Abel",
+    "display": "KGB",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Colonel rank",
+      "sub": "Senior intelligence officer"
+     },
+     {
+      "label": "Mission",
+      "sub": "Deep cover operative"
+     }
+    ],
+    "frames": 102,
+    "seed": 168
+   }
+  },
+  {
+   "i": 2,
+   "start": 9.481,
+   "end": 13.665,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "PILOT",
+      "HELD",
+      "LONG"
+     ],
+     "circle": "PILOT",
+     "sub": "Francis Gary Powers returns after 1960 incident"
+    },
+    "frames": 100,
+    "seed": 167
+   }
+  },
+  {
+   "i": 3,
+   "start": 13.665,
+   "end": 18.459,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Border Crossing",
+    "draw": {
+     "kind": "map",
+     "focus": "berlin",
+     "highlight": [
+      "Germany"
+     ],
+     "pins": [
+      "Glienicke Bridge"
+     ],
+     "arrows": []
+    },
+    "frames": 115,
+    "seed": 167,
+    "tex": "tex/03.png"
+   }
+  },
+  {
+   "i": 4,
+   "start": 18.459,
+   "end": 23.417,
+   "spec": {
+    "type": "folha",
+    "kind": "document",
+    "title": "",
+    "draw": {
+     "kind": "document",
+     "agency": "US Department of Justice",
+     "date": "10 FEB 1962",
+     "title": "Prisoner Exchange Protocol",
+     "stamp": "DECLASSIFIED",
+     "lines": 8
+    },
+    "frames": 119,
+    "seed": 167,
+    "tex": "tex/04.png"
+   }
+  },
+  {
+   "i": 5,
+   "start": 23.417,
+   "end": 27.936,
+   "spec": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Exchange Time",
+    "name": "Countdown",
+    "display": "8:50",
+    "fill": 0.3,
+    "callouts": [
+     {
+      "label": "Start time",
+      "sub": "Scheduled for morning"
+     },
+     {
+      "label": "Stakes",
+      "sub": "Two nations involved"
+     }
+    ],
+    "frames": 108,
+    "seed": 172
+   }
+  },
+  {
+   "i": 6,
+   "start": 27.936,
+   "end": 31.559,
+   "spec": {
+    "type": "bars",
+    "title": "PRISONER COUNT",
+    "subtitle": "Total exchanged",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Abel",
+      "value": 1.0
+     },
+     {
+      "label": "Powers",
+      "value": 1.0
+     }
+    ],
+    "hero": 0,
+    "frames": 87,
+    "seed": 167
+   }
+  },
+  {
+   "i": 7,
+   "start": 31.559,
+   "end": 35.845,
+   "spec": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Final Order",
+    "name": "Transfer",
+    "display": "8:53",
+    "fill": 0.8,
+    "callouts": [
+     {
+      "label": "Route",
+      "sub": "West to East"
+     },
+     {
+      "label": "Status",
+      "sub": "Official transfer"
+     }
+    ],
+    "frames": 103,
+    "seed": 174
+   }
+  },
+  {
+   "i": 8,
+   "start": 35.845,
+   "end": 40.186,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Return Path",
+    "draw": {
+     "kind": "map",
+     "focus": "berlin",
+     "highlight": [
+      "Germany"
+     ],
+     "pins": [],
+     "arrows": [
+      [
+       "East",
+       "West"
+      ]
+     ]
+    },
+    "frames": 104,
+    "seed": 167,
+    "tex": "tex/08.png"
+   }
+  },
+  {
+   "i": 9,
+   "start": 40.186,
+   "end": 44.815,
+   "spec": {
+    "type": "folha",
+    "kind": "document",
+    "title": "",
+    "draw": {
+     "kind": "document",
+     "agency": "Intelligence Agency",
+     "date": "10 FEB 1962",
+     "title": "Bridge Security Report",
+     "stamp": "CONFIDENTIAL",
+     "lines": 8
+    },
+    "frames": 111,
+    "seed": 167,
+    "tex": "tex/09.png"
+   }
+  },
+  {
+   "i": 10,
+   "start": 44.815,
+   "end": 48.726,
+   "spec": {
+    "type": "objeto",
+    "object": "candle",
+    "title": "Short Duration",
+    "name": "Brief Swap",
+    "display": "5 min",
+    "fill": 0.2,
+    "callouts": [
+     {
+      "label": "Total time",
+      "sub": "Duration of activity"
+     },
+     {
+      "label": "Conclusion",
+      "sub": "Order restored"
+     }
+    ],
+    "frames": 94,
+    "seed": 177
+   }
+  },
+  {
+   "i": 11,
+   "start": 48.726,
+   "end": 53.265,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "Two worlds",
+     "crossed",
+     "at the",
+     "Bridge"
+    ],
+    "highlight": "crossed",
+    "frames": 109,
+    "seed": 167
+   }
+  },
+  {
+   "i": 12,
+   "start": 53.265,
+   "end": 58.125,
+   "spec": {
+    "type": "folha",
+    "kind": "document",
+    "title": "",
+    "draw": {
+     "kind": "document",
+     "agency": "State Department",
+     "date": "12 DEC 1962",
+     "title": "Post-Exchange Debrief",
+     "stamp": "DECLASSIFIED",
+     "lines": 8
+    },
+    "frames": 117,
+    "seed": 167,
+    "tex": "tex/12.png"
+   }
+  },
+  {
+   "i": 13,
+   "start": 58.125,
+   "end": 62.471,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "Silence is",
+     "the loudest",
+     "part of",
+     "History"
+    ],
+    "highlight": "History",
+    "frames": 104,
+    "seed": 167
+   }
+  }
+ ]
+}

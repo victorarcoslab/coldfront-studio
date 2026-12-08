@@ -1,0 +1,282 @@
+{
+ "topic": "The 1962 spy swap of Rudolf Abel and Francis Gary Powers",
+ "title": "The Glienicke Bridge Exchange",
+ "character": "Rudolf Abel, KGB Colonel",
+ "retention_devices": "Peak is beat 12 (the crossing); Re-hooks at beat 4 (the bridge), beat 8 (the choice), and beat 11 (the tension).",
+ "beats": [
+  {
+   "say": "10 February 1962: A silent bridge awaits a historic swap.",
+   "emotion": "Tense",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Glienicke Bridge",
+    "draw": {
+     "kind": "map",
+     "focus": "berlin",
+     "highlight": [
+      "Germany"
+     ],
+     "pins": [
+      "Berlin"
+     ],
+     "arrows": [
+      [
+       "West",
+       "East"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "say": "Rudolf Abel, a master Soviet spy, steps into the morning mist.",
+   "emotion": "Cold",
+   "shot": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "The Spy",
+    "name": "Abel",
+    "display": "KGB",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Colonel rank",
+      "sub": "Senior intelligence officer"
+     },
+     {
+      "label": "Mission",
+      "sub": "Deep cover operative"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Across the border, Francis Gary Powers waits to return home.",
+   "emotion": "Anxious",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "PILOT",
+      "HELD",
+      "LONG"
+     ],
+     "circle": "PILOT",
+     "sub": "Francis Gary Powers returns after 1960 incident"
+    }
+   }
+  },
+  {
+   "say": "The Glienicke Bridge connects two worlds separated by ideological iron.",
+   "emotion": "Solemn",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Border Crossing",
+    "draw": {
+     "kind": "map",
+     "focus": "berlin",
+     "highlight": [
+      "Germany"
+     ],
+     "pins": [
+      "Glienicke Bridge"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "Negotiators signed the order to finalize this delicate intelligence deal.",
+   "emotion": "Formal",
+   "shot": {
+    "type": "folha",
+    "kind": "document",
+    "title": "",
+    "draw": {
+     "kind": "document",
+     "agency": "US Department of Justice",
+     "date": "10 FEB 1962",
+     "title": "Prisoner Exchange Protocol",
+     "stamp": "DECLASSIFIED",
+     "lines": 8
+    }
+   }
+  },
+  {
+   "say": "Years of tension culminated in these few shivering, uncertain hours.",
+   "emotion": "Heavy",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Exchange Time",
+    "name": "Countdown",
+    "display": "8:50",
+    "fill": 0.3,
+    "callouts": [
+     {
+      "label": "Start time",
+      "sub": "Scheduled for morning"
+     },
+     {
+      "label": "Stakes",
+      "sub": "Two nations involved"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Three minutes past the hour, movement begins on the bridge.",
+   "emotion": "Alert",
+   "shot": {
+    "type": "bars",
+    "title": "PRISONER COUNT",
+    "subtitle": "Total exchanged",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Abel",
+      "value": 1.0
+     },
+     {
+      "label": "Powers",
+      "value": 1.0
+     }
+    ],
+    "hero": 0
+   }
+  },
+  {
+   "say": "Abel leaves his confinement, walking toward the center of history.",
+   "emotion": "Determined",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Final Order",
+    "name": "Transfer",
+    "display": "8:53",
+    "fill": 0.8,
+    "callouts": [
+     {
+      "label": "Route",
+      "sub": "West to East"
+     },
+     {
+      "label": "Status",
+      "sub": "Official transfer"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Powers walks forward, finally leaving the Soviet Union behind him.",
+   "emotion": "Relieved",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Return Path",
+    "draw": {
+     "kind": "map",
+     "focus": "berlin",
+     "highlight": [
+      "Germany"
+     ],
+     "pins": [],
+     "arrows": [
+      [
+       "East",
+       "West"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "say": "Observers watched from the shadows, ensuring no sudden tactical error.",
+   "emotion": "Watchful",
+   "shot": {
+    "type": "folha",
+    "kind": "document",
+    "title": "",
+    "draw": {
+     "kind": "document",
+     "agency": "Intelligence Agency",
+     "date": "10 FEB 1962",
+     "title": "Bridge Security Report",
+     "stamp": "CONFIDENTIAL",
+     "lines": 8
+    }
+   }
+  },
+  {
+   "say": "The swap is verified, and the bridge is cleared immediately.",
+   "emotion": "Controlled",
+   "shot": {
+    "type": "objeto",
+    "object": "candle",
+    "title": "Short Duration",
+    "name": "Brief Swap",
+    "display": "5 min",
+    "fill": 0.2,
+    "callouts": [
+     {
+      "label": "Total time",
+      "sub": "Duration of activity"
+     },
+     {
+      "label": "Conclusion",
+      "sub": "Order restored"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Two men crossed paths, changing the geopolitical landscape forever.",
+   "emotion": "Struck",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "Two worlds",
+     "crossed",
+     "at the",
+     "Bridge"
+    ],
+    "highlight": "crossed"
+   }
+  },
+  {
+   "say": "Years later, files confirmed the meticulous nature of these negotiations.",
+   "emotion": "Reflective",
+   "shot": {
+    "type": "folha",
+    "kind": "document",
+    "title": "",
+    "draw": {
+     "kind": "document",
+     "agency": "State Department",
+     "date": "12 DEC 1962",
+     "title": "Post-Exchange Debrief",
+     "stamp": "DECLASSIFIED",
+     "lines": 8
+    }
+   }
+  },
+  {
+   "say": "History is written by the secrets kept during the night.",
+   "emotion": "Earnest",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "Silence is",
+     "the loudest",
+     "part of",
+     "History"
+    ],
+    "highlight": "History"
+   }
+  }
+ ],
+ "words": 140,
+ "angulo": "a spy exchange or a defection, told through one day"
+}
