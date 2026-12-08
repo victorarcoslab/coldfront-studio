@@ -1,0 +1,29 @@
+{
+ "day": "2026-12-09",
+ "videos": [
+  {
+   "slot": 1,
+   "id": "HV34vBd2A8o",
+   "title": "Why a Soviet Officer Ignored a Nuclear Strike Warning in 1983",
+   "topic": "The 1983 Soviet nuclear false alarm incident",
+   "publish_at": "2026-12-09T13:50:00+00:00",
+   "estilo": "cena3d"
+  },
+  {
+   "slot": 2,
+   "id": "MDCB3oBTctM",
+   "title": "How a 90cm Car Beat the Berlin Wall in 1963",
+   "topic": "The Heinz Meixner 1963 Austin-Healey Sprite escape",
+   "publish_at": "2026-12-09T17:50:00+00:00",
+   "estilo": "cena3d"
+  },
+  {
+   "slot": 3,
+   "id": "fWqoHLxdcV4",
+   "title": "1962: What Really Happened on the Glienicke Bridge?",
+   "topic": "The 1962 spy swap of Rudolf Abel and Francis Gary Powers",
+   "publish_at": "2026-12-09T21:50:00+00:00",
+   "estilo": "cena3d"
+  }
+ ]
+}
