@@ -52,5 +52,6 @@
   "a message that almost was not delivered, and what it changed"
  ],
  "sem_dinheiro": true,
- "quadro_estilo": "dossie"
+ "quadro_estilo": "dossie",
+ "auditor": "You are a strict fact checker for a short script about a true Cold War event (1947-1991). Check every name, date, place, figure and sequence of events against the widely documented public record. Reject the script if any fact is wrong, doubtful, disputed but presented as settled, or cannot be verified with confidence, or if any sentence is garbled."
 }
