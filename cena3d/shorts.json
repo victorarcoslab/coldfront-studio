@@ -1,0 +1,56 @@
+{
+ "ativo": true,
+ "canal": "Cold Front Files",
+ "voz": "am_onyx",
+ "velocidade": 1.0,
+ "horarios_utc": [
+  "13:50",
+  "17:50",
+  "21:50"
+ ],
+ "tipos": [
+  "map",
+  "document",
+  "news",
+  "objeto",
+  "bars",
+  "quote"
+ ],
+ "objetos": [
+  "envelope",
+  "alarm_clock",
+  "hourglass",
+  "notebook",
+  "candle"
+ ],
+ "estilo": "You write for \"Cold Front Files\", an English YouTube channel that tells true Cold War stories (1947-1991) as declassified case files: spies, near-misses, escapes and secret projects. Audience: US/UK adults 20-55 who like history and thrillers. Tone: tense, measured, documentary, never sensational. Structure: cold open on the tensest minute, then who, where and why, the plan, the moment it almost went wrong, the outcome, and what was declassified later. Rules: real events from the public record, people named only for facts on public record, every date, place and number real and consistent (put the key facts in the \"numbers\" field), history not politics, no comparisons with today's conflicts, no contempt for any nationality, no graphic violence, no weapons instructions, educational, advertiser-friendly, no profanity.",
+ "regra_gancho": "- Beat 1 is the hook: 9 words or fewer, the tensest minute of ONE true Cold War story (1947-1991) as a concrete fact with a time, a date or a number, and its\n  shot is \"map\", \"document\", \"news\" or \"objeto\" (never \"quote\").\n- No fictional character: real events, people named only for facts on the public record. Use \"map\" at least three times (where it happened, the route as arrows, the cities as pins; today's borders and names, write \"Soviet Union\" for the USSR and \"Germany\" for East or West Germany), \"document\" for orders, reports and what was declassified later (date in the form 26 SEP 1983), \"news\" for what the public was told (invented newspaper name), \"objeto\" for time and things (alarm_clock for the exact minute, hourglass for the time left to decide, envelope for a message, notebook for a written line, candle for a long night), \"bars\" at most once for numbers of the same unit (fmt \"{:,}\").\n- Every date and figure on screen is said in the narration.",
+ "regra_conteudo": "- Public record only; use only names, dates and figures you are sure of and leave out any detail you are not sure of. History, not politics: no comparisons with today's conflicts, no contempt for any nationality, no graphic violence, no weapons instructions. End with what was declassified or what the moment changed.",
+ "regra_titulo": "the moment and what was at stake as a curiosity gap, with the year",
+ "gancho_objeto": "alarm_clock",
+ "gancho_display": "",
+ "hashtags": "#shorts #coldwar #history",
+ "tags_reserva": [
+  "cold war",
+  "history",
+  "declassified"
+ ],
+ "tiktok_tags": "#coldwar #history #declassified #fyp",
+ "proibido": [
+  "how to build",
+  "today's war",
+  "the enemy today"
+ ],
+ "aviso": "For education and entertainment only. Documents shown are illustrations, not reproductions of real files. Script, 3D scenes and narration were produced with the help of AI tools.",
+ "angulos": [
+  "a near miss: a false alarm or a misread signal, and the person who waited",
+  "an escape across a border or a wall, and the detail that made it work",
+  "a spy exchange or a defection, told through one day",
+  "a secret project that stayed hidden for decades, and what the documents later showed",
+  "a tense standoff at one place on the map, hour by hour",
+  "a flight, a submarine or a ship that went where it should not have, and how both sides stepped back",
+  "a message that almost was not delivered, and what it changed"
+ ],
+ "sem_dinheiro": true,
+ "quadro_estilo": "dossie"
+}
