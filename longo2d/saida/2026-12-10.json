@@ -1,9 +1,19 @@
 {
  "date": "2026-12-10",
  "canal": "Cold Front Files",
- "status": "erro",
- "at": "2026-12-10T00:20:05+00:00",
- "etapa": "roteiro",
- "erro": "RuntimeError: roteiro com 1872 palavras, fora de 1400-1700",
- "minutos_de_maquina": 6.8
+ "status": "publicado",
+ "at": "2026-12-10T00:29:21+00:00",
+ "title": "How Soviet Titanium Built America's Secret Mach 3 Jet",
+ "topic": "How the CIA secretly purchased Soviet titanium for the A-12",
+ "duration": 801.0,
+ "qa_visual": {
+  "ok": true,
+  "problems": []
+ },
+ "words": 1906,
+ "minutos_de_maquina": 35.6,
+ "video_id": "kr93N7NVaXI",
+ "url": "https://youtu.be/kr93N7NVaXI",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
 }
