@@ -34,6 +34,52 @@
   "#coldfrontfiles"
  ],
  "ideias": "Examples of the kind: the Berlin tunnel, Stanislav Petrov 1983, the hollow nickel case.",
- "voz": "am_michael",
- "evitar": []
+ "voz": "bm_fable",
+ "evitar": [],
+ "visual": {
+  "palette": {
+   "bg": "#E6E2D3",
+   "wall": "#DCD6C2",
+   "floor": "#B8AE8E",
+   "capHi": "#FF4136",
+   "hair": "#1A1A1A",
+   "hairHi": "#333333",
+   "pants": "#3A3A2E",
+   "pantsShade": "#2E2E24",
+   "cyan": "#A8C686"
+  },
+  "host": {
+   "hair": "short"
+  },
+  "salas": [
+   "plain",
+   "board"
+  ],
+  "capY": 1400,
+  "acentos": [
+   {
+    "shirt": "#5B6B3A",
+    "shirtShade": "#4A572F"
+   },
+   {
+    "shirt": "#6B5B3A",
+    "shirtShade": "#574A2F"
+   },
+   {
+    "shirt": "#3A4A5B",
+    "shirtShade": "#2F3C4A"
+   }
+  ],
+  "musica": {
+   "tipo": "tension",
+   "bpm": [
+    72,
+    80
+   ],
+   "tons": [
+    -4,
+    -2
+   ]
+  }
+ }
 }
