@@ -1,0 +1,39 @@
+{
+ "nome": "Cold Front Files",
+ "nicho": "spies, near-misses and secret projects of the Cold War, from the declassified record",
+ "formato": "one real, documented Cold War story (a spy trick, a near-miss, a secret project, an escape) with the year and the place on a map.",
+ "cenas": [
+  "map",
+  "clue",
+  "timer",
+  "danger",
+  "number",
+  "phone",
+  "versus",
+  "travel",
+  "react",
+  "building"
+ ],
+ "props": [
+  "rocket",
+  "plane",
+  "ship",
+  "flag",
+  "letter",
+  "key",
+  "mask",
+  "phone",
+  "clock",
+  "magnifier",
+  "globe"
+ ],
+ "categoria": 27,
+ "hashtags": [
+  "#coldwar",
+  "#history",
+  "#coldfrontfiles"
+ ],
+ "ideias": "Examples of the kind: the Berlin tunnel, Stanislav Petrov 1983, the hollow nickel case.",
+ "voz": "am_michael",
+ "evitar": []
+}
