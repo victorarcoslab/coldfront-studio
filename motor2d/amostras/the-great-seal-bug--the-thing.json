@@ -1,0 +1,110 @@
+{
+ "title": "The Cold War spy gift that listened for seven years",
+ "topic": "The Great Seal Bug (The Thing)",
+ "voice": "am_michael",
+ "description": "In 1945, Soviet children presented the US ambassador in Moscow with a carved wooden seal. Hidden inside was a revolutionary battery-free listening device created by Theremin.",
+ "tags": [
+  "cold war history",
+  "spy stories",
+  "the great seal bug",
+  "theremin bug",
+  "moscow 1945",
+  "cia history",
+  "declassified history",
+  "cold front files"
+ ],
+ "speed": 1.25,
+ "lead": 0.4,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "sources": [
+  "https://www.cia.gov/legacy/museum/artifact/the-thing/",
+  "https://www.britannica.com/topic/The-Thing-listening-device"
+ ],
+ "lines": [
+  {
+   "text": "Well, could a wooden plaque spy for seven years?",
+   "caps": "WELL, *COULD | A *WOODEN | PLAQUE *SPY | FOR *SEVEN YEARS?",
+   "scene": {
+    "type": "hook",
+    "prop": "flag",
+    "on": "plaque",
+    "action": "show"
+   }
+  },
+  {
+   "text": "In nineteen forty-five, Moscow children gifted this crest.",
+   "caps": "IN NINETEEN *FORTY-FIVE, | MOSCOW *CHILDREN | GIFTED THIS *CREST.",
+   "scene": {
+    "type": "map",
+    "where": "east",
+    "big": "1945",
+    "label": "MOSCOW",
+    "prop": "flag",
+    "on": "Moscow"
+   }
+  },
+  {
+   "text": "Inside hid a bug requiring zero batteries.",
+   "caps": "INSIDE *HID | A *BUG | REQUIRING ZERO *BATTERIES.",
+   "scene": {
+    "type": "clue",
+    "prop": "magnifier",
+    "label": "NO BATTERIES",
+    "on": "bug"
+   }
+  },
+  {
+   "text": "So radio beams outside activated it silently.",
+   "caps": "SO RADIO *BEAMS | OUTSIDE *ACTIVATED | IT *SILENTLY.",
+   "scene": {
+    "type": "danger",
+    "prop": "phone",
+    "label": "WIRETAPPED",
+    "on": "radio"
+   }
+  },
+  {
+   "text": "Which means enemy spies heard top-secret meetings.",
+   "caps": "WHICH MEANS *ENEMY | SPIES *HEARD | TOP-SECRET *MEETINGS.",
+   "scene": {
+    "type": "think",
+    "mood": "smirk",
+    "label": "EXPOSED",
+    "prop": "key",
+    "on": "spies"
+   }
+  },
+  {
+   "text": "But technicians exposed it in nineteen fifty-two.",
+   "caps": "BUT *TECHNICIANS | EXPOSED *IT | IN NINETEEN *FIFTY-TWO.",
+   "scene": {
+    "type": "react",
+    "mood": "shock",
+    "label": "WAIT!",
+    "prop": "magnifier",
+    "on": "exposed"
+   }
+  },
+  {
+   "text": "Well, never trust a gift on your wall!",
+   "caps": "WELL, *NEVER | TRUST A *GIFT | ON YOUR *WALL!",
+   "scene": {
+    "type": "outro",
+    "prop": "flag",
+    "on": "wall",
+    "exit": true
+   }
+  }
+ ],
+ "factcheck": {
+  "ok": true,
+  "problems": []
+ },
+ "duracao": 20.353,
+ "qa_visual": {
+  "ok": true,
+  "problems": []
+ }
+}
