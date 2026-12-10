@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-10",
+ "canal": "Cold Front Files",
+ "status": "erro",
+ "at": "2026-12-10T00:20:05+00:00",
+ "etapa": "roteiro",
+ "erro": "RuntimeError: roteiro com 1872 palavras, fora de 1400-1700",
+ "minutos_de_maquina": 6.8
+}
