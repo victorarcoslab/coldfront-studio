@@ -1,9 +1,19 @@
 {
  "date": "2026-12-12",
  "canal": "Cold Front Files",
- "status": "erro",
- "at": "2026-12-12T06:47:15+00:00",
- "etapa": "roteiro",
- "erro": "RuntimeError: não saiu um tema novo em 3 tentativas: Your previous idea \"How Soviet Titanium Built America's Fastest Spy Plane\" is too close to \"CIA covert procurement of Soviet titanium for the A-12\". Pick a clearly different subject.",
- "minutos_de_maquina": 1.0
+ "status": "publicado",
+ "at": "2026-12-12T10:18:13+00:00",
+ "title": "How Soviet Titanium Built America's Fastest Spy Plane",
+ "topic": "How CIA shell companies secretly bought Soviet titanium for Lockheed",
+ "duration": 818.6,
+ "qa_visual": {
+  "ok": true,
+  "problems": []
+ },
+ "words": 1867,
+ "minutos_de_maquina": 34.1,
+ "video_id": "67Cgb-KMyn0",
+ "url": "https://youtu.be/67Cgb-KMyn0",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
 }
