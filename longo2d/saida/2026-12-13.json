@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-13",
+ "canal": "Cold Front Files",
+ "status": "publicado",
+ "at": "2026-12-13T05:24:34+00:00",
+ "title": "How the US Stole a Soviet Flying Tank from the Desert",
+ "topic": "The 1988 CIA theft of a Soviet Mi-24 Hind",
+ "duration": 725.1,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "27.15: broken/empty frame with an unscaled, microscopic asset in the center",
+   "515.85: broken/empty frame with an unscaled, microscopic asset in the center"
+  ]
+ },
+ "words": 1903,
+ "minutos_de_maquina": 41.3,
+ "video_id": "ZwuUejBaZ9g",
+ "url": "https://youtu.be/ZwuUejBaZ9g",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
