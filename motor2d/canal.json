@@ -1,8 +1,9 @@
 {
  "nome": "Cold Front Files",
  "nicho": "spies, near-misses and secret projects of the Cold War, from the declassified record",
- "formato": "one real, documented Cold War story (a spy trick, a near-miss, a secret project, an escape) with the year and the place on a map.",
+ "formato": "ONE real, documented Cold War story told through an everyday object the viewer knows (a coin, a tooth, a gift, a shoe, an umbrella, a pigeon): open on the object as if the viewer were holding it, then the trick step by step with the year and the place on a map, then how it was caught or revealed.",
  "cenas": [
+  "hook",
   "map",
   "clue",
   "timer",
@@ -81,5 +82,22 @@
     -2
    ]
   }
+ },
+ "padrao": {
+  "medido_em": "2026-12-14",
+  "gancho": "Line 1 hands the object to the viewer ('You are holding an ordinary nickel. It is hollow.'); scene 1 shows that object (hook with action 'show', or clue), the map comes after.",
+  "titulos": [
+   "The Wooden Gift That Listened for 7 Years",
+   "The Spy Radio Hidden in a Tooth",
+   "What Was Hidden Inside This Nickel?"
+  ],
+  "titulo_max": 48,
+  "titulo_proibido": [
+   "operation",
+   "declassified",
+   "secret plan",
+   "cia's $"
+  ],
+  "fora": "odd borders and geography trivia, engineering failures, company histories"
  }
 }
