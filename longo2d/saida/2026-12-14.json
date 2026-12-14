@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-14",
+ "canal": "Cold Front Files",
+ "status": "publicado",
+ "at": "2026-12-14T04:37:42+00:00",
+ "title": "The Great Seal Bug: The Soviet Gift That Spied for 7 Years",
+ "topic": "How a passive Soviet bug spied on US ambassadors for seven years",
+ "duration": 777.7,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "29.10: misspelled 'COLD WARS' (missing apostrophe)",
+   "184.30: truncated on-screen text 'ELECTRIC CAPACIT'",
+   "281.30: 'KOREAN WAR' label contradicts 1945 narration",
+   "339.50: truncated on-screen text 'CLASSIFIED STRATEG'",
+   "630.50: garbled caption 'WIRING TO DETECTING'"
+  ]
+ },
+ "words": 1746,
+ "minutos_de_maquina": 32.5,
+ "video_id": "j45pHs72Vqo",
+ "url": "https://youtu.be/j45pHs72Vqo",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
