@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-16",
+ "canal": "Cold Front Files",
+ "status": "publicado",
+ "at": "2026-12-16T06:48:52+00:00",
+ "title": "When a Soviet Nuclear Satellite Crashed in Canada",
+ "topic": "The 1978 nuclear retrieval of crashed Soviet satellite Cosmos 954",
+ "duration": 747.8,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "364.65: misspelled on-screen text 'RADIOLOGICAL HAZAR'"
+  ]
+ },
+ "words": 1662,
+ "minutos_de_maquina": 37.8,
+ "video_id": "fVBN3vN4U8M",
+ "url": "https://youtu.be/fVBN3vN4U8M",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
