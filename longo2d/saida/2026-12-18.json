@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-18",
+ "canal": "Cold Front Files",
+ "status": "publicado",
+ "at": "2026-12-18T18:25:15+00:00",
+ "title": "How MI6 Smuggled a KGB Double Agent Out of Moscow",
+ "topic": "The 1985 MI6 exfiltration of KGB double agent Oleg Gordievsky",
+ "duration": 751.2,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "235.00: Sun icon used for 'NIGHT' label",
+   "141.00: Indoor room image contradicts narration about stepping onto the pavement",
+   "178.60: Indoor room image contradicts narration about a phone booth",
+   "404.20: Indoor room image contradicts narration about an idling car (Granada)",
+   "648.60: Indoor room image contradicts narration about a car trunk",
+   "686.20: Duplicate caption 'THIS INTELLIGENCE ALLOWED' also appears at 573.40"
+  ]
+ },
+ "words": 1934,
+ "minutos_de_maquina": 73.4,
+ "video_id": "lRrVBp_3Bus",
+ "url": "https://youtu.be/lRrVBp_3Bus",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
